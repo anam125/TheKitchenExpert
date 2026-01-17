@@ -1,0 +1,114 @@
+/* Background Color for the entire page */
+body {
+    background-color: #e7e7e9; /* Soft grey background */
+}
+
+/* Hero Section with background image */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('/img/backcover.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Overlay for Hero Section */
+header.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
+    z-index: 0;
+}
+
+/* Text in Hero Section */
+header.hero-section h1,
+header.hero-section p {
+    position: relative;
+    z-index: 1;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Recipe card image settings */
+.recipe-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Dark background section */
+.bg-dark {
+    background-color: rgb(14, 47, 82) !important;
+}
+
+/* Footer styling */
+footer {
+    background-color: #07243b;
+}
+ 
+.body-recipes {
+  display: flex;
+  justify-content: center;  /* Aligns content horizontally */
+  align-items: center;      /* Aligns content vertically */
+  height: 100vh;            /* Full viewport height */
+  margin: 0;                /* Removes default margin */
+  background-color: #ffffff;  /* White background */
+  font-family: 'Arial', sans-serif;
+  color: #333;              /* Dark gray text for contrast */
+}
+
+.container-recipes {
+  text-align: center;  /* Center the text inside */
+  background: rgba(0, 0, 0, 0.1); /* Optional: very light dark overlay */
+  padding: 30px;
+  border-radius: 15px;  /* Optional: rounded corners */
+  max-width: 700px;     /* Limit the width of content */
+  width: 100%;          /* Ensure it fills the screen on smaller devices */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Optional: soft shadow around the container */
+}
+
+/* Heading styles */
+.container-recipes h1 {
+  font-size: 3rem;  /* Adjust the heading size */
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333; /* Dark text color */
+}
+
+/* Paragraph styles */
+.container-recipes p {
+  font-size: 1.2rem;
+  line-height: 1.5;  /* Add line height for readability */
+  color: #555;  /* Light gray for paragraph text */
+}
+
+/* Optional: Add a button or link styling */
+.container-recipes a {
+  color: #ffffff;
+  text-decoration: none;
+  background-color: #007bff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.container-recipes a:hover {
+  background-color: #0056b3;
+}
+
+.container-recipes .ingredients-span{
+    display: block;
+}
+    
+    
+    
+    
